@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: asian_countries_clean
+    description: "Cleaned and enriched asian countries data from RAW layer"
+    columns:
+      - name: id
+        description: "Primary key"
+        data_tests:
+          - unique
+          - not_null
+      - name: country_name
+        data_tests:
+          - not_null
+      - name: population
+        data_tests:
+          - not_null
